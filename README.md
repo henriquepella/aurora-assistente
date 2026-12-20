@@ -9,6 +9,12 @@ e sempre mostram o domínio usado e as fontes consultadas.
 > (Aurora Serviços Digitais S.A.). O projeto não alega conformidade regulatória nem segurança
 > de produção.
 
+## Minha participação
+
+Defini o escopo e os três agentes, revisei o código e acompanhei os testes de encaminhamento de perguntas e de busca nos documentos.
+
+[Ver demonstração e contexto do projeto](https://www.henriquepella.com.br/pt/projects/aurora-assistente)
+
 ## Sumário
 
 - [Status da entrega](#status-da-entrega)
